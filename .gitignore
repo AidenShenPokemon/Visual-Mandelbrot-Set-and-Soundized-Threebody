@@ -1,0 +1,32 @@
+# ---- 依赖目录（体积 204MB，换机器用 pip install -r requirements.txt 重建）----
+_vendor/
+pip-*/
+venv/
+.venv/
+env/
+site-packages/
+
+# ---- Python 缓存与编译产物 ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- 运行产物：默认上传，想给仓库瘦身就取消下面注释 ----
+# outputs/video/
+# outputs/variants/
+# RESULT/backup/
+
+# ---- 视频/音频等大二进制，可选的更严格规则 ----
+# *.mp4
+# *.wav
+
+# ---- 系统与编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.log

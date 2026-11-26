@@ -1,0 +1,6 @@
+numpy>=1.24,<2.3
+numba==0.61.2
+llvmlite==0.44.0
+Pillow>=9.0
+imageio-ffmpeg>=0.8
+tqdm>=4.60
