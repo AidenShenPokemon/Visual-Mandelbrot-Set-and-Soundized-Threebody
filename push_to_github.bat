@@ -67,7 +67,7 @@ echo.
 echo ==================================================
 echo   上传成功！ https://github.com/%UN%/%RN%
 echo ==================================================
-start "" "https://github.com/new?name=%RN%"
+start "" "https://github.com/%UN%/%RN%"
 pause
 exit /b 0
 
