@@ -61,6 +61,9 @@ Windows 凭据管理器，以后不用再登录。
 
 ## 五、常见报错
 
+> **双击后窗口一闪而过？** 原脚本用的是 LF 换行，Windows 批处理必须用 CRLF，已修复。
+> 若还出现，就在文件夹地址栏输入 `cmd` 回车，再敲 `push_to_github.bat` 运行，这样报错信息会留在窗口里。
+
 | 报错 | 处理 |
 |---|---|
 | `Support for password authentication was removed` | GitHub 不收账号密码。让弹窗走浏览器登录；或在 GitHub → Settings → Developer settings → Personal access tokens 生成 token 当密码用 |
